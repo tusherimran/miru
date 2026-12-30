@@ -1,6 +1,6 @@
 {
-  "versionCode": 115,
-  "versionName": "8.44",
-  "apkUrl": "https://github.com/tusherimran/miru/releases/download/v8.44/Miru-v8.44.apk",
-  "notes": "GitHub আপডেট চেক যোগ হয়েছে। exel = এক্সেল ঠিক হয়েছে। সিম্বল প্যানেলে স্ল্যাশ এসেছে, চেপে ধরলে ব্যাকস্ল্যাশ।"
+  "versionCode": 116,
+  "versionName": "8.45",
+  "apkUrl": "https://github.com/tusherimran/miru/releases/download/v8.45/Miru-v8.45.apk",
+  "notes": "বাক্যের শুরুতে বড় হাতের E দিয়ে Exel/Exes লিখলেও এখন এক্সেল/এক্সেস আসবে।"
 }
